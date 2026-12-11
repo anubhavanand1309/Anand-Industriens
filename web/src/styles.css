@@ -1,0 +1,33 @@
+:root { --navy: #0F2A4A; --gold: #F5B301; --bg: #f4f6fa; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: #1a1a1a; }
+header { display: flex; align-items: center; gap: 10px; background: var(--navy); color: #fff; padding: 10px 16px; }
+header img { height: 36px; }
+header h1 { font-size: 1.1rem; margin: 0; flex: 1; }
+main { max-width: 560px; margin: 0 auto; padding: 16px; }
+.card { background: #fff; border-radius: 12px; padding: 16px; margin: 12px 0; box-shadow: 0 1px 4px #0002; display: flex; flex-direction: column; gap: 10px; }
+input, select { padding: 10px; border: 1px solid #ccd; border-radius: 8px; font-size: 1rem; }
+button { background: var(--gold); color: var(--navy); border: 0; border-radius: 8px; padding: 10px 14px; font-weight: 700; font-size: 1rem; cursor: pointer; }
+button.link { background: none; color: inherit; text-decoration: underline; padding: 4px; font-weight: 400; }
+main button.link { color: var(--navy); }
+.tabs { display: flex; gap: 8px; }
+.tabs button { flex: 1; background: #dde3ee; }
+.tabs .on { background: var(--gold); }
+.tag { font-size: .8rem; padding: 2px 8px; border-radius: 99px; background: #e5e9f2; margin-left: 8px; }
+.tag.assigned, .tag.in_progress { background: #fff1c2; }
+.tag.completed { background: #d3f2dc; }
+.tag.cancelled { background: #f6d6d6; }
+.err { color: #b00020; }
+p { margin: 0; } h2 { margin: 8px 0; }
+label { display: flex; gap: 8px; align-items: center; }
+.group{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.thread, .quote { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid #e3e7ef; padding-top: 10px; }
+.quote { background: #f7f9fc; border-radius: 8px; padding: 10px; }
+.msgs { max-height: 220px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; }
+.msgs p { padding: 6px 10px; border-radius: 10px; max-width: 85%; background: #e5e9f2; }
+.msgs .me { align-self: flex-end; background: #fff1c2; }
+.row { display: flex; gap: 6px; flex-wrap: wrap; } .row input { flex: 1; min-width: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+.grid figure { margin: 0; } .grid img { width: 100%; border-radius: 8px; } .grid figcaption { font-size: .8rem; }
+.btn { background: var(--gold); color: var(--navy); border-radius: 8px; padding: 10px 14px; font-weight: 700; cursor: pointer; }
+.bill { border-top: 1px dashed #bbc; padding-top: 8px; display: flex; flex-direction: column; gap: 4px; }
